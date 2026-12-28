@@ -375,3 +375,7 @@ API Key 可分别从 DeepSeek 平台、OpenAI API 平台或 OpenCode Console 获
 ## 📄 许可证
 
 MIT 协议。详见 [LICENSE](LICENSE)。
+
+## Codex Cloud
+
+仅在独立云端副本中使用 [云端开发说明](scripts/cloud/README_CN.md)。从仓库根目录执行 `bash scripts/cloud/setup.sh` 初始化，`bash scripts/cloud/dev.sh` 启动，`bash scripts/cloud/check.sh` 运行测试和构建。桌面开发继续沿用原有快捷命令。

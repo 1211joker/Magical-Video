@@ -34,3 +34,7 @@ docs/
 
 # 环境
 .env
+
+# Codex Cloud isolated environment
+/.cloud/
+**/__pycache__/
