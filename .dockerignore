@@ -18,3 +18,5 @@ backend/.study-data/
 docs/
 .claude/
 .codex/
+
+.cloud/
